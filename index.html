@@ -126,6 +126,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offs
  #p-cart,#p-checkout,#p-status,#p-game,#p-owner,#p-services,#p-contacts,#p-privacy,#p-authors{max-width:640px;margin-left:auto;margin-right:auto}
 }
 <style>
+.tabs{position:sticky;top:calc(58px + env(safe-area-inset-top,0px));z-index:7;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px max(16px,env(safe-area-inset-left,0px)) 10px;background:var(--bgo);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.tabs::-webkit-scrollbar{display:none}.tabs a{flex:none;padding:8px 14px;border-radius:999px;background:var(--card);color:var(--tx);font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}
+html{scroll-padding-top:120px}
 .hd .tgp{margin-left:auto;margin-right:8px}.tgp{flex:none;display:inline-flex!important;background:#229ED9!important;color:#fff!important;;align-items:center;gap:6px;border-radius:999px;padding:9px 13px;background:#229ED9;color:#fff;font-size:14px;font-weight:700;text-decoration:none;box-shadow:var(--sh)}
 @media(max-width:400px){.tgp span{display:none}.tgp{padding:9px 11px}}
 #sizes{flex-wrap:wrap}#sizes button{flex:1 0 30%}
@@ -150,11 +152,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offs
 <nav class="nav"><a data-go="services">Услуги</a><a data-go="reviews">Отзывы</a><a data-sc="how">Как это работает</a><a data-go="contacts">Связаться</a></nav>
 <a class="tgp" href="https://t.me/+79675348846" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.1 1.8 11.6c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg><span>Telegram</span></a>
 <button class="cartp" data-go="cart" id="cartp">🛒 Заказ <i id="cn" class="hid">0</i></button></header>
+<nav class="tabs" aria-label="Разделы"><a data-sc="tag">Калькулятор</a><a data-sc="gal">Наши работы</a><a data-sc="extras">Доп. услуги</a><a data-go="reviews">Отзывы</a><a data-go="services">Цены</a><a data-go="contacts">Контакты</a></nav>
 <main class="w">
 
 <section id="p-home">
  <div class="hg"><div class="hl">
- <h1 id="tag"></h1><p class="sub">Выберите вид уборки и площадь — стоимость посчитается сразу.</p>
+ <h1 id="tag"></h1><p class="sub">✓ Профессиональная химия и инвентарь — привозим всё с собой.<br>Выберите вид уборки и площадь — стоимость посчитается сразу.</p>
  <div class="c stage"><div id="stg"><canvas id="cv"></canvas></div><div class="bub" id="bub"></div><button class="rb" id="rst" aria-label="Повернуть заново">⟳</button><p class="hint">Потяните, чтобы повернуть</p>
   <div class="dock" id="items"></div></div></div>
  <div class="hr"><div class="c"><h3 id="itn" style="font-size:19px"></h3><p id="isel" style="font-size:13px;margin:-4px 0 10px"></p><div class="seg" id="sizes"></div>
@@ -216,7 +219,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offs
 <section id="p-services" class="hid"><button class="back" data-go="home">◂ На главную</button><h1 style="margin-top:2px">Услуги</h1><p class="sub">Клининг в Санкт-Петербурге. Выберите вид уборки и посчитайте стоимость. Точную цену подтвердим по телефону.</p>
  <div class="sfacts" id="sfacts"></div>
  <div class="svc" id="svc"></div>
- <h2>От расчёта до уборки</h2><div class="c"><div class="step"><i>1</i><p>Выберите вид уборки и площадь, стоимость посчитается на сайте.</p></div><div class="step"><i>2</i><p>Оставьте заявку: адрес, удобное время, фото по желанию.</p></div><div class="step"><i>3</i><p>Мы свяжемся, уточним цену и согласуем выезд.</p></div><div class="step"><i>4</i><p>Приезжаю со своей химией и инвентарём.</p></div></div>
+ <h2>От расчёта до уборки</h2><div class="c"><div class="step"><i>1</i><p>Выберите вид уборки и площадь, стоимость посчитается на сайте.</p></div><div class="step"><i>2</i><p>Оставьте заявку: адрес, удобное время, фото по желанию.</p></div><div class="step"><i>3</i><p>Мы свяжемся, уточним цену и согласуем выезд.</p></div><div class="step"><i>4</i><p>Приезжаем с профессиональной химией и инвентарём.</p></div></div>
  <h2>Условия выезда</h2><div class="c" id="terms"></div>
  <button class="btn" data-go="home">Рассчитать стоимость</button></section>
 
